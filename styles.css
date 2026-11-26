@@ -429,6 +429,14 @@ header .row {
   max-width: 768px;
 }
 
+.fa-solid, .fas {
+  font-weight: 900;
+}
+
+.fa-star {
+  --fa: "\f005";
+}
+
 /*
 
 FEATURES
@@ -844,7 +852,7 @@ FEATURES
 }
 
 .testimonial__rating {
-  color: rgba (246, 173, 85);
+  color: #F6AD55;
   margin-right: 2px;
   margin-top: 4px;
 }
@@ -904,6 +912,13 @@ FEATURES
   display: flex;
   align-items: center;
   justify-content: space-between;
+}
+
+.fa-star {
+  color: #f6ad55;
+  display: inline-block;
+  height: 1.25rem;
+  width: 1.25rem;
 }
 
 .plan:nth-child(2) .plan__name,
@@ -1118,8 +1133,7 @@ FEATURES
   margin: 4px 0;
 }
 
-.fa-star {
-  color: rgb(246 173 85);
+.fas-star {
   display: inline-block;
   height: 1.25rem;
   width: 1.25rem;
@@ -1340,6 +1354,19 @@ footer {
   .plans {
     flex-direction: column;
     align-items: center;
+  }
+}
+
+@media (max-width: 768px) {
+    .quality__description, .quality__img--wrapper, .steps__description, .steps__img--wrapper, .values__description, .values__img, .testimonials__description, .testimonials__img {
+        width: 100%;
+        max-width: 448px;
+    }
+}
+
+@media (max-width: 768px) {
+  #steps .row, testimonials .row {
+    flex-direction: column;
   }
 }
 

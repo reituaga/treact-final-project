@@ -202,6 +202,7 @@ nav {
   background-color: transparent;
   border: none;
   transition: all 300ms ease;
+  display: none;
 }
 
 .btn__menu--svg:hover {
@@ -283,6 +284,7 @@ header .row {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  flex-direction: column;
 }
 
 .header__description {
@@ -1558,6 +1560,12 @@ footer {
 @media (max-width: 1024px) {
   .feature {
     width: calc(50%);
+  }
+}
+
+@media (max-width: 768px) {
+  .feature {
+    width: calc(100%);
   }
 }
 

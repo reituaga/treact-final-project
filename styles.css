@@ -1713,7 +1713,7 @@ footer {
 
 @media (max-width: 1280px) {
   .testimonials__img {
-    width: 40%;
+    width: 100%;
   }
 }
 
@@ -1726,7 +1726,6 @@ footer {
 
 @media (max-width: 1024px) {
   .testimonials__description {
-    padding-left: 48px;
     width: 100%;
   }
 }

@@ -914,6 +914,7 @@ FEATURES
   display: flex;
   align-items: center;
   justify-content: space-between;
+  flex-direction: column;
 }
 
 .fa-star {
@@ -1612,6 +1613,24 @@ footer {
   display: block;
 }
 
+@media (max-width: 768px) {
+  #quality .row {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 768px) {
+  #values .row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: column;
+  }
+}
+
 @media (max-width: 1024px) {
   .header .row {
     flex-direction: column;
@@ -1675,6 +1694,30 @@ footer {
   .testimonials__description {
     padding-left: 48px;
   }
+}
+
+@media (max-width: 1024px) {
+#testimonials .row {
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 1024px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-direction: column;
+  } 
+}
+
+@media (max-width: 768px) {
+#testimonials .row {
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 768px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-direction: column;
+  } 
 }
 
 @media (max-width: 1024px) {

@@ -1041,6 +1041,8 @@ FEATURES
 }
 
 .start__container {
+  max-width: 1280px;
+  margin: auto;
   padding: 96px 0;
   width: 100%;
   background-color: rgb(100, 21, 255);
@@ -1350,6 +1352,35 @@ footer {
 @media (max-width: 1024px) {
   .btn__menu {
     display: block;
+  }
+}
+
+@media (max-width: 1024px) {
+  .start__container {
+    max-width: 1024px;
+    margin: auto;
+    width: 100%;
+    background-color: rgb(100, 21, 255);
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+}
+
+@media (max-width: 1024px) {
+  .start__buttons {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 768px) {
+  .start__buttons {
+    display: flex;
+    align-items: center;
+    justify-content: center;
   }
 }
 
@@ -1693,6 +1724,7 @@ footer {
 @media (max-width: 1024px) {
   .testimonials__description {
     padding-left: 48px;
+    width: 100%;
   }
 }
 

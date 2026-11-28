@@ -284,7 +284,6 @@ header .row {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  flex-direction: column;
 }
 
 .header__description {
@@ -1335,6 +1334,11 @@ footer {
     color: #1a202c;
     line-height: 1.25;
   }
+}
+
+@media (max-width: 768px) {
+  header .row {
+  flex-direction: column;}
 }
 
 @media (max-width: 1280px) {
